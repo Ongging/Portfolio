@@ -26,5 +26,5 @@ Machine learning system for predicting stroke risk using an ensemble model.
 
 App link:
 https://drive.google.com/file/d/1SuwdZfGIy1kNRJT9TZTqfkTpY56EAcxy/view?usp=sharing
-
-3. 
+Video Demo link:
+https://youtu.be/3dvz7B3H8v0
